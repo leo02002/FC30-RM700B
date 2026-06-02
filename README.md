@@ -8,7 +8,7 @@ win+R powershell
 
 pip3 install vgamepad pyserial python-dotenv colorama
 
-platform-tools - DJI_RM700_Controller
+RUN DJI_RM700B_Controller.exe
 
 
 -------------------------------------------------------------------------------
